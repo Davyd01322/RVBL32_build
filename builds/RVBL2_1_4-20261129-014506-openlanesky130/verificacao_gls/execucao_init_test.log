@@ -1,0 +1,13 @@
+UDP ram[1][0] Q interno = x
+VCD info: dumpfile gls_partial.vcd opened for output.
+--------------------------------
+INICIO DA SIMULACAO GLS
+--------------------------------
+[101000 ns] Reset desativado
+PASSOU: tx_o acompanhou rx_i = 1
+PASSOU: tx_o acompanhou rx_i = 0
+PASSOU: barramento GPIO recebeu 0xA5
+--------------------------------
+FIM DA SIMULACAO GLS
+--------------------------------
+tb_top_init_test.v:716: $finish called at 100161000 (1ps)

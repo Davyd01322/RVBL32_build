@@ -1,0 +1,5 @@
+Warning: Yosys has only limited support for tri-state logic at the moment. (/chipinventor/OpenLane/designs/spm/src/hdl.v:1510)
+Warning: Yosys has only limited support for tri-state logic at the moment. (/chipinventor/OpenLane/designs/spm/src/hdl.v:1511)
+Warning: Replacing memory \regs with list of registers. See /chipinventor/OpenLane/designs/spm/src/hdl.v:1078
+ABC: Warning: Detected 2 multi-output gates (for example, "sky130_fd_sc_hd__fa_1").
+Warnings: 3 unique messages, 3 total

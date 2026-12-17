@@ -1,0 +1,107 @@
+OpenROAD b16bda7e82721d10566ff7e2b68f1ff0be9f9e38 
+Features included (+) or not (-): +Charts +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+define_corners Typical
+read_liberty -corner Typical /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Using 1e-12 for capacitance...
+Using 1e+03 for resistance...
+Using 1e-09 for time...
+Using 1e+00 for voltage...
+Using 1e-03 for current...
+Using 1e-09 for power...
+Using 1e-06 for distance...
+[INFO]: Reading ODB at '/chipinventor/OpenLane/designs/spm/runs/RUN_2026.11.29_01.45.06/results/floorplan/top.odb'…
+Reading design constraints file at '/chipinventor/OpenLane/scripts/base.sdc'…
+[INFO]: Setting output delay to: 8.0
+[INFO]: Setting input delay to: 8.0
+[INFO]: Setting load to: 0.033442
+[INFO]: Setting clock uncertainty to: 0.25
+[INFO]: Setting clock transition to: 0.15
+[INFO]: Setting timing derate to: 5.0 %
+[INFO]: Setting RC values...
+[INFO]: Setting signal min routing layer to: met1 and clock min routing layer to met3. 
+[INFO]: Setting signal max routing layer to: met5 and clock max routing layer to met5. 
+[WARNING GPL-0150] -skip_io will disable timing driven mode.
+[WARNING GPL-0151] -skip_io will disable routability driven mode.
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  5.520 10.880 ) ( 819.260 824.160 ) um
+[INFO GPL-0006] NumInstances:             36796
+[INFO GPL-0007] NumPlaceInstances:        26717
+[INFO GPL-0008] NumFixedInstances:        10079
+[INFO GPL-0009] NumDummyInstances:            0
+[INFO GPL-0010] NumNets:                  26720
+[INFO GPL-0011] NumPins:                  93424
+[INFO GPL-0012] DieBBox:  (  0.000  0.000 ) ( 824.955 835.675 ) um
+[INFO GPL-0013] CoreBBox: (  5.520 10.880 ) ( 819.260 824.160 ) um
+[INFO GPL-0016] CoreArea:            661798.467 um^2
+[INFO GPL-0017] NonPlaceInstsArea:    14107.280 um^2
+[INFO GPL-0018] PlaceInstsArea:      264984.141 um^2
+[INFO GPL-0019] Util:                    40.912 %
+[INFO GPL-0020] StdInstsArea:        264984.141 um^2
+[INFO GPL-0021] MacroInstsArea:           0.000 um^2
+[INFO GPL-0031] FillerInit:NumGCells:     29536
+[INFO GPL-0032] FillerInit:NumGNets:      26720
+[INFO GPL-0033] FillerInit:NumGPins:      93424
+[INFO GPL-0023] TargetDensity:            0.450
+[INFO GPL-0024] AvrgPlaceInstArea:        9.918 um^2
+[INFO GPL-0025] IdealBinArea:            22.040 um^2
+[INFO GPL-0026] IdealBinCnt:              30026
+[INFO GPL-0027] TotalBinArea:        661798.467 um^2
+[INFO GPL-0028] BinCnt:       128    128
+[INFO GPL-0029] BinSize: (  6.358  6.354 )
+[INFO GPL-0030] NumBins: 16384
+[NesterovSolve] Iter:    1 overflow: 0.999 HPWL: 67168548
+[NesterovSolve] Iter:   10 overflow: 0.999 HPWL: 43699774
+[NesterovSolve] Iter:   20 overflow: 0.999 HPWL: 43452993
+[NesterovSolve] Iter:   30 overflow: 0.999 HPWL: 43426191
+[NesterovSolve] Iter:   40 overflow: 0.999 HPWL: 43423604
+[NesterovSolve] Iter:   50 overflow: 0.999 HPWL: 43420514
+[NesterovSolve] Iter:   60 overflow: 0.999 HPWL: 43422292
+[NesterovSolve] Iter:   70 overflow: 0.999 HPWL: 43436997
+[NesterovSolve] Iter:   80 overflow: 0.999 HPWL: 43474566
+[NesterovSolve] Iter:   90 overflow: 0.999 HPWL: 43556834
+[NesterovSolve] Iter:  100 overflow: 0.999 HPWL: 43771295
+[NesterovSolve] Iter:  110 overflow: 0.999 HPWL: 44459173
+[NesterovSolve] Iter:  120 overflow: 0.998 HPWL: 46860462
+[NesterovSolve] Iter:  130 overflow: 0.997 HPWL: 53733431
+[NesterovSolve] Iter:  140 overflow: 0.996 HPWL: 67330005
+[NesterovSolve] Iter:  150 overflow: 0.993 HPWL: 85530580
+[NesterovSolve] Iter:  160 overflow: 0.990 HPWL: 107527161
+[NesterovSolve] Iter:  170 overflow: 0.986 HPWL: 135533139
+[NesterovSolve] Iter:  180 overflow: 0.981 HPWL: 167873488
+[NesterovSolve] Iter:  190 overflow: 0.974 HPWL: 201317642
+[NesterovSolve] Iter:  200 overflow: 0.964 HPWL: 241530981
+[NesterovSolve] Iter:  210 overflow: 0.950 HPWL: 291180551
+[NesterovSolve] Iter:  220 overflow: 0.931 HPWL: 348598735
+[NesterovSolve] Iter:  230 overflow: 0.908 HPWL: 411490973
+[NesterovSolve] Iter:  240 overflow: 0.882 HPWL: 477100539
+[NesterovSolve] Iter:  250 overflow: 0.852 HPWL: 543659517
+[NesterovSolve] Iter:  260 overflow: 0.819 HPWL: 609047353
+[NesterovSolve] Iter:  270 overflow: 0.782 HPWL: 671208135
+[NesterovSolve] Iter:  280 overflow: 0.742 HPWL: 733863965
+[NesterovSolve] Iter:  290 overflow: 0.697 HPWL: 795586799
+[NesterovSolve] Iter:  300 overflow: 0.649 HPWL: 856092884
+[NesterovSolve] Iter:  310 overflow: 0.594 HPWL: 911023362
+[NesterovSolve] Iter:  320 overflow: 0.538 HPWL: 969954646
+[NesterovSolve] Iter:  330 overflow: 0.487 HPWL: 1028080350
+[NesterovSolve] Iter:  340 overflow: 0.435 HPWL: 1056337494
+[NesterovSolve] Iter:  350 overflow: 0.386 HPWL: 1076612832
+[NesterovSolve] Iter:  360 overflow: 0.349 HPWL: 1107034215
+[NesterovSolve] Iter:  370 overflow: 0.316 HPWL: 1122371280
+[NesterovSolve] Iter:  380 overflow: 0.286 HPWL: 1136773225
+[NesterovSolve] Iter:  390 overflow: 0.256 HPWL: 1147792839
+[NesterovSolve] Iter:  400 overflow: 0.226 HPWL: 1155812176
+[NesterovSolve] Iter:  410 overflow: 0.199 HPWL: 1161614904
+[NesterovSolve] Iter:  420 overflow: 0.174 HPWL: 1166004260
+[NesterovSolve] Iter:  430 overflow: 0.153 HPWL: 1168992422
+[NesterovSolve] Iter:  440 overflow: 0.132 HPWL: 1171502249
+[NesterovSolve] Iter:  450 overflow: 0.114 HPWL: 1173572166
+[NesterovSolve] Iter:  460 overflow: 0.099 HPWL: 1175351648
+[NesterovSolve] Finished with Overflow: 0.098953
+Setting global connections for newly added cells…
+Writing OpenROAD database to '/chipinventor/OpenLane/designs/spm/runs/RUN_2026.11.29_01.45.06/tmp/placement/7-global_skip_io.odb'…
+Writing netlist to '/chipinventor/OpenLane/designs/spm/runs/RUN_2026.11.29_01.45.06/tmp/placement/7-global_skip_io.nl.v'…
+Writing powered netlist to '/chipinventor/OpenLane/designs/spm/runs/RUN_2026.11.29_01.45.06/tmp/placement/7-global_skip_io.pnl.v'…
+Writing layout to '/chipinventor/OpenLane/designs/spm/runs/RUN_2026.11.29_01.45.06/tmp/placement/7-global_skip_io.def'…

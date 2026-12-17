@@ -1,0 +1,14 @@
+(DELAYFILE
+    (SDFVERSION "3.0")
+    (DESIGN "sky130_fd_sc_hd__mux2_1")
+    (TIMESCALE 1ns)
+    (CELL
+        (CELLTYPE "sky130_fd_sc_hd__mux2_1")
+        (INSTANCE)
+        (DELAY
+            (ABSOLUTE
+                (IOPATH A0 X (5:5:5) (5:5:5))
+            )
+        )
+    )
+)

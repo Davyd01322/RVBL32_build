@@ -1,0 +1,43 @@
+echo "===== PREPARANDO CAMINHOS DOS MODELOS ====="
+
+mapfile -t CELL_DIRS < <(
+    find /home/davydpinheiro/sky130_fd_sc_hd/cells \
+        -mindepth 1 -maxdepth 1 -type d
+)
+
+INC_ARGS=("-I$PWD/../teste_sdf/sky130_timed")
+
+for dir in "${CELL_DIRS[@]}"; do
+    INC_ARGS+=("-I$dir")
+done
+
+echo "Diretorios funcionais adicionados: ${#CELL_DIRS[@]}"
+
+echo
+echo "===== COMPILACAO GLS COM SDF ====="
+
+set -o pipefail
+
+iverilog -g2012 -gspecify -Ttyp \
+    -DUSE_POWER_PINS -DFUNCTIONAL "${INC_ARGS[@]}" \
+    -s tb_top -o gls_timed_final.vvp \
+    -f /tmp/modelos_sky130_timed.txt \
+    ../../results/final/verilog/gl/top.v \
+    ../sky130_ef_stubs.v \
+    tb_top_timed_final.v \
+    2>&1 | tee compilacao_timed_final.log
+
+STATUS=${PIPESTATUS[0]}
+
+echo
+echo "===== STATUS DA COMPILACAO: $STATUS ====="
+
+if [ "$STATUS" -eq 0 ]; then
+    ls -lh gls_timed_final.vvp compilacao_timed_final.log
+else
+    echo "Compilacao ainda apresenta erros. Simulacao nao sera iniciada."
+fi
+
+echo "===== EXECUCAO GLS TEMPORIZADO COM SDF ====="
+
+vvp gls_timed_final.vvp 2>&1 | tee execucao_timed_final.log

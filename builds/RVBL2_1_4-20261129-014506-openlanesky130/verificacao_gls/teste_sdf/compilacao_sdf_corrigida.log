@@ -1,0 +1,7 @@
+/home/davydpinheiro/sky130_fd_sc_hd/cells/dfrtp/sky130_fd_sc_hd__dfrtp.functional.pp.v:63: warning: macro UNIT_DELAY undefined (and assumed null) at this point.
+/home/davydpinheiro/sky130_fd_sc_hd/cells/dfstp/sky130_fd_sc_hd__dfstp.functional.pp.v:63: warning: macro UNIT_DELAY undefined (and assumed null) at this point.
+/home/davydpinheiro/sky130_fd_sc_hd/cells/dfxtp/sky130_fd_sc_hd__dfxtp.functional.pp.v:59: warning: macro UNIT_DELAY undefined (and assumed null) at this point.
+/home/davydpinheiro/sky130_fd_sc_hd/cells/dfxtp/sky130_fd_sc_hd__dfxtp.specify.v:23: warning: Timing checks are not supported and delayed signal "CLK_delayed" will not be driven.
+/home/davydpinheiro/sky130_fd_sc_hd/cells/dfxtp/sky130_fd_sc_hd__dfxtp.specify.v:23: warning: Timing checks are not supported and delayed signal "D_delayed" will not be driven.
+/home/davydpinheiro/sky130_fd_sc_hd/cells/dfxtp/sky130_fd_sc_hd__dfxtp.specify.v:24: warning: Timing checks are not supported and delayed signal "CLK_delayed" will not be driven.
+/home/davydpinheiro/sky130_fd_sc_hd/cells/dfxtp/sky130_fd_sc_hd__dfxtp.specify.v:24: warning: Timing checks are not supported and delayed signal "D_delayed" will not be driven.

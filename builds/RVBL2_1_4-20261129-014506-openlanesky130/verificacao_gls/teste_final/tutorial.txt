@@ -1,0 +1,12 @@
+iverilog -g2012 -DUSE_POWER_PINS -DFUNCTIONAL \
+    "${INC_FUNC[@]}" \
+    -s tb_top \
+    -o gls_final.vvp \
+    -f /tmp/modelos_sky130.txt \
+    ../../results/final/verilog/gl/top.v \
+    ../sky130_ef_stubs.v \
+    tb_top_final.v \
+    2>&1 | tee compilacao_final.log
+
+
+vvp gls_final.vvp 2>&1 | tee execucao_gls_final.log

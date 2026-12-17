@@ -1,0 +1,12 @@
+VCD info: dumpfile gls_ram.vcd opened for output.
+--------------------------------
+INICIO DA SIMULACAO GLS
+--------------------------------
+[100000 ns] Reset desativado
+PASSOU: tx_o acompanhou rx_i = 1
+PASSOU: tx_o acompanhou rx_i = 0
+PASSOU: barramento GPIO recebeu 0xA5
+--------------------------------
+FIM DA SIMULACAO GLS
+--------------------------------
+tb_top_ram.v:602: $finish called at 100160000 (1ps)

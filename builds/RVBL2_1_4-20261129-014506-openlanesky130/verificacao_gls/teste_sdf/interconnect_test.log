@@ -1,0 +1,4 @@
+t=0.000 ns A=0 Y=0
+t=2.000 ns A=1 Y=1
+t=12.000 ns A=0 Y=0
+interconnect_test.v:28: $finish called at 22000 (1ps)

@@ -1,0 +1,4 @@
+specify
+( negedge RESET_B => ( Q +: RESET_B ) ) = 0:0:0 ;  // delay is tris
+( posedge CLK => ( Q : CLK ) ) = ( 0:0:0 , 0:0:0 ) ; // delays are tris , tfall
+endspecify

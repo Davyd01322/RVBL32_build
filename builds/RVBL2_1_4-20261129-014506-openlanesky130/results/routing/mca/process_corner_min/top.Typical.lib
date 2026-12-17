@@ -1,0 +1,149 @@
+library (top) {
+  comment                        : "";
+  delay_model                    : table_lookup;
+  simulation                     : false;
+  capacitive_load_unit (1,pF);
+  leakage_power_unit             : 1pW;
+  current_unit                   : "1A";
+  pulling_resistance_unit        : "1kohm";
+  time_unit                      : "1ns";
+  voltage_unit                   : "1v";
+  library_features(report_delay_calculation);
+
+  input_threshold_pct_rise : 50;
+  input_threshold_pct_fall : 50;
+  output_threshold_pct_rise : 50;
+  output_threshold_pct_fall : 50;
+  slew_lower_threshold_pct_rise : 20;
+  slew_lower_threshold_pct_fall : 20;
+  slew_upper_threshold_pct_rise : 80;
+  slew_upper_threshold_pct_fall : 80;
+  slew_derate_from_library : 1.0;
+
+
+  nom_process                    : 1.0;
+  nom_temperature                : 100.0;
+  nom_voltage                    : 1.60;
+
+  lu_table_template(template_1) {
+    variable_1 : total_output_net_capacitance;
+    index_1 ("0.00050,  0.00159,  0.00506,  0.01608,  0.05115,  0.16265,  0.51728");
+  }
+  type ("pins_io") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 8;
+    bit_from : 7;
+    bit_to : 0;
+  }
+
+  cell ("top") {
+    interface_timing : true;
+    pin("clk_i") {
+      direction : input;
+      clock : true;
+      capacitance : 0.1280;
+      timing() {
+        timing_sense : positive_unate;
+        timing_type : min_clock_tree_path;
+	cell_rise(scalar) {
+          values("2.93139");
+	}
+	cell_fall(scalar) {
+          values("0.90634");
+	}
+      }
+      timing() {
+        timing_sense : positive_unate;
+        timing_type : max_clock_tree_path;
+	cell_rise(scalar) {
+          values("1.66740");
+	}
+	cell_fall(scalar) {
+          values("1.31919");
+	}
+      }
+    }
+    pin("rst_i") {
+      direction : input;
+      capacitance : 0.0453;
+      timing() {
+        related_pin : "clk_i";
+        timing_type : hold_rising;
+	fall_constraint(scalar) {
+          values("1.54728");
+	}
+      }
+      timing() {
+        related_pin : "clk_i";
+        timing_type : setup_rising;
+	fall_constraint(scalar) {
+          values("-0.82049");
+	}
+      }
+    }
+    pin("rx_i") {
+      direction : input;
+      capacitance : 0.0086;
+    }
+    pin("tx_o") {
+      direction : output;
+      capacitance : 0.0009;
+      timing() {
+        related_pin : "rx_i";
+        timing_sense : positive_unate;
+        timing_type : combinational;
+	cell_rise(template_1) {
+          values("0.50506,0.50936,0.52058,0.54798,0.62102,0.84464,1.55335");
+	}
+	rise_transition(template_1) {
+          values("0.02225,0.02559,0.03531,0.06470,0.16190,0.48226,1.50559");
+	}
+	cell_fall(template_1) {
+          values("0.44652,0.45042,0.46051,0.48366,0.53779,0.69012,1.17023");
+	}
+	fall_transition(template_1) {
+          values("0.02072,0.02335,0.03049,0.04989,0.10906,0.30670,0.94745");
+	}
+      }
+    }
+    bus("pins_io") {
+      bus_type : pins_io;
+      direction : inout;
+      capacitance : 0.0000;
+    pin("pins_io[7]") {
+      direction : inout;
+      capacitance : 0.0597;
+    }
+    pin("pins_io[6]") {
+      direction : inout;
+      capacitance : 0.1998;
+    }
+    pin("pins_io[5]") {
+      direction : inout;
+      capacitance : 0.0556;
+    }
+    pin("pins_io[4]") {
+      direction : inout;
+      capacitance : 0.1326;
+    }
+    pin("pins_io[3]") {
+      direction : inout;
+      capacitance : 0.0825;
+    }
+    pin("pins_io[2]") {
+      direction : inout;
+      capacitance : 0.2052;
+    }
+    pin("pins_io[1]") {
+      direction : inout;
+      capacitance : 0.0966;
+    }
+    pin("pins_io[0]") {
+      direction : inout;
+      capacitance : 0.1149;
+    }
+    }
+  }
+
+}

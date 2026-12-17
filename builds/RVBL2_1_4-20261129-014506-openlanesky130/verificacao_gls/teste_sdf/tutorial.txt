@@ -1,0 +1,9 @@
+iverilog -g2012 -gspecify -Ttyp \
+    -DUSE_POWER_PINS -DFUNCTIONAL \
+    "${INC_ARGS[@]}" \
+    -s tb_top \
+    -o gls_sdf_timed.vvp \
+    -f /tmp/modelos_sky130_timed.txt \
+    ../../results/final/verilog/gl/top.v \
+    ../sky130_ef_stubs.v \
+    tb_top_sdf_local.v

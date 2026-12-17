@@ -1,0 +1,17 @@
+(DELAYFILE
+  (SDFVERSION "3.0")
+  (DESIGN "sky130_fd_sc_hd__dfrtp_1")
+  (TIMESCALE 1ns)
+  (CELL
+    (CELLTYPE "sky130_fd_sc_hd__dfrtp_1")
+    (INSTANCE)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH CLK Q
+          (0.378:0.378:0.378)
+          (0.399:0.399:0.399)
+        )
+      )
+    )
+  )
+)
